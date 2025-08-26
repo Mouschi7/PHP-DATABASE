@@ -1,0 +1,21 @@
+{
+      "name": "richard/database",
+      "description": "PHP Practice Code 101. Starting Point to Full-Stack Developer",
+      "authors": [
+            {
+                  "name": "Mouschi07",
+                  "email": "johnclintonbaarde130@gmail.com"
+            }
+      ],
+      "require-dev": {
+            "phpstan/phpstan": "1.10",
+            "phpstan/extension-installer": "^1.4",
+            "friendsofphp/php-cs-fixer": "^3.86"
+      },
+      "config": {
+            "allow-plugins": {
+                  "phpstan/extension-installer": true
+            }
+      },
+      "version": "1.0.0"
+}
