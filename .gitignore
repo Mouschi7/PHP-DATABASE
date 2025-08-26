@@ -1,0 +1,22 @@
+# Composer dependencies
+/vendor/
+
+# Cache and logs
+*.cache
+*.log
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PHP CS Fixer cache
+.php-cs-fixer.cache
+
+# Environment files (never upload credentials!)
+.env
+.env.local
+.env.*.local
